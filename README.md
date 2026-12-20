@@ -151,3 +151,13 @@ reduced-motion support and sufficient contrast in light and dark themes.
 - The statement "PDF" is the browser's print dialog (Save as PDF), not a generated PDF file.
 - If a browser lacks Albanian locale data, dates and amounts use a built-in Albanian fallback.
 - Deployed pages are marked `noindex`. The build in `dist/` can be served by any static host.
+
+## Quick demo walkthrough
+
+1. Open the [live demo](https://projekti-ebanking-student.vercel.app/) and choose Mobile or Internet Banking.
+2. Sign in using the demo credentials.
+3. Perform a simulated transfer and check the updated balance and transaction history.
+4. Open the other banking version in a second tab of the same browser to check synchronization.
+5. Reset the demo data from Settings when needed.
+
+Both tabs must use the same site origin for browser storage synchronization. Use fictional information when testing the forms.
