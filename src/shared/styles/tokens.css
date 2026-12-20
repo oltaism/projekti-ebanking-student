@@ -1,0 +1,164 @@
+/* =========================================================
+   TEB Bank – shared design tokens (CSS custom properties)
+   Used by the landing page, Mobile Banking and Internet Banking.
+   Each application has its own layout/component CSS files.
+   ========================================================= */
+
+:root {
+  /* Brand */
+  --brand-800: #08503f;
+  --brand-700: #0b6b58;
+  --brand-600: #0f7f69;
+  --brand-500: #12977c;
+  --brand-200: #b9e6d8;
+  --brand-100: #e2f4ee;
+  --brand-50: #f1faf7;
+  --accent: #7fe0c4;
+
+  /* Neutrals */
+  --text: #0f1d2b;
+  --text-soft: #314356;
+  --muted: #5c6f82;
+  --faint: #8795a1;
+  --line: #e3e8ed;
+  --line-strong: #cfd7df;
+  --bg: #f3f5f7;
+  --surface: #ffffff;
+  --surface-2: #f7f9fa;
+  --overlay: rgba(15, 29, 43, 0.45);
+
+  /* Status */
+  --success: #11804f;
+  --success-bg: #e3f5ec;
+  --danger: #c23a3a;
+  --danger-bg: #fbe9e9;
+  --warning: #9a6200;
+  --warning-bg: #fdf3dc;
+  --info: #2a63c9;
+  --info-bg: #e6eefb;
+
+  /* Typography */
+  --font: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;
+
+  /* Shape and depth */
+  --radius-sm: 8px;
+  --radius: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --shadow-sm: 0 1px 2px rgba(15, 29, 43, 0.06);
+  --shadow: 0 2px 8px rgba(15, 29, 43, 0.06), 0 1px 2px rgba(15, 29, 43, 0.04);
+  --shadow-lg: 0 12px 32px rgba(15, 29, 43, 0.14);
+  --focus-ring: 0 0 0 3px rgba(18, 151, 124, 0.35);
+  --transition: 160ms ease;
+
+  color-scheme: light;
+}
+
+/* Dark theme – activated with <html data-theme="dark"> */
+:root[data-theme='dark'] {
+  --brand-700: #1a9a7e;
+  --brand-600: #22ad8e;
+  --brand-500: #2fc19f;
+  --brand-200: #1f4f44;
+  --brand-100: #173a33;
+  --brand-50: #13302a;
+  --text: #e7edf2;
+  --text-soft: #c6d1db;
+  --muted: #93a4b5;
+  --faint: #6f8193;
+  --line: #243445;
+  --line-strong: #2f4255;
+  --bg: #0c141c;
+  --surface: #142029;
+  --surface-2: #1a2834;
+  --overlay: rgba(0, 0, 0, 0.6);
+  --success: #3ccf8e;
+  --success-bg: #123526;
+  --danger: #f07a7a;
+  --danger-bg: #3a1a1c;
+  --warning: #f0b84f;
+  --warning-bg: #3a2c10;
+  --info: #79a7f5;
+  --info-bg: #17263f;
+  --shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.5);
+  color-scheme: dark;
+}
+
+/* ---------- Small reset ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box; /* the box model: padding and border are included in width */
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font);
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--text);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, p, figure, dl, dd {
+  margin: 0;
+}
+
+img, svg {
+  display: block;
+  max-width: 100%;
+}
+
+button, input, select, textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: var(--brand-700);
+}
+
+:focus-visible {
+  outline: none;
+  box-shadow: var(--focus-ring);
+}
+
+.visually-hidden {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.amount {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.amount.income { color: var(--success); }
+.amount.expense { color: var(--text); }
+
+.mono {
+  font-family: var(--font-mono);
+  letter-spacing: 0.02em;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

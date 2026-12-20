@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 340" role="img" aria-labelledby="devTitle">
+  <title id="devTitle">Laptop and smartphone showing the TEB banking applications</title>
+  <!-- Laptop -->
+  <rect x="40" y="30" width="380" height="240" rx="14" fill="#0f1d2b"/>
+  <rect x="54" y="44" width="352" height="212" rx="6" fill="#f4f7f6"/>
+  <rect x="54" y="44" width="70" height="212" fill="#0b6b58"/>
+  <rect x="66" y="62" width="46" height="8" rx="4" fill="#7fe0c4"/>
+  <rect x="66" y="86" width="40" height="6" rx="3" fill="#ffffff" opacity=".6"/>
+  <rect x="66" y="102" width="34" height="6" rx="3" fill="#ffffff" opacity=".6"/>
+  <rect x="66" y="118" width="42" height="6" rx="3" fill="#ffffff" opacity=".6"/>
+  <rect x="66" y="134" width="30" height="6" rx="3" fill="#ffffff" opacity=".6"/>
+  <rect x="138" y="58" width="80" height="44" rx="6" fill="#ffffff"/>
+  <rect x="228" y="58" width="80" height="44" rx="6" fill="#ffffff"/>
+  <rect x="318" y="58" width="76" height="44" rx="6" fill="#ffffff"/>
+  <rect x="146" y="68" width="40" height="6" rx="3" fill="#9aa8b5"/>
+  <rect x="146" y="82" width="56" height="10" rx="3" fill="#0f1d2b"/>
+  <rect x="236" y="68" width="40" height="6" rx="3" fill="#9aa8b5"/>
+  <rect x="236" y="82" width="52" height="10" rx="3" fill="#0b6b58"/>
+  <rect x="326" y="68" width="40" height="6" rx="3" fill="#9aa8b5"/>
+  <rect x="326" y="82" width="48" height="10" rx="3" fill="#c2410c"/>
+  <rect x="138" y="112" width="170" height="130" rx="6" fill="#ffffff"/>
+  <g fill="#0b6b58">
+    <rect x="156" y="190" width="14" height="40" rx="2"/>
+    <rect x="186" y="170" width="14" height="60" rx="2"/>
+    <rect x="216" y="160" width="14" height="70" rx="2"/>
+    <rect x="246" y="178" width="14" height="52" rx="2"/>
+    <rect x="276" y="150" width="14" height="80" rx="2"/>
+  </g>
+  <rect x="318" y="112" width="76" height="130" rx="6" fill="#ffffff"/>
+  <circle cx="356" cy="160" r="26" fill="none" stroke="#0b6b58" stroke-width="12"/>
+  <path d="M356 134a26 26 0 0 1 24 16" fill="none" stroke="#f59e0b" stroke-width="12"/>
+  <path d="M20 270h420l-18 22H38z" fill="#1d2e3f"/>
+  <!-- Phone -->
+  <rect x="380" y="110" width="120" height="216" rx="20" fill="#0f1d2b"/>
+  <rect x="390" y="122" width="100" height="192" rx="12" fill="#f4f7f6"/>
+  <rect x="390" y="122" width="100" height="70" rx="12" fill="#0b6b58"/>
+  <rect x="400" y="138" width="40" height="6" rx="3" fill="#7fe0c4"/>
+  <rect x="400" y="154" width="64" height="12" rx="4" fill="#ffffff"/>
+  <rect x="400" y="202" width="80" height="22" rx="6" fill="#ffffff"/>
+  <rect x="400" y="230" width="80" height="22" rx="6" fill="#ffffff"/>
+  <rect x="400" y="258" width="80" height="22" rx="6" fill="#ffffff"/>
+  <rect x="390" y="292" width="100" height="22" fill="#ffffff"/>
+  <circle cx="410" cy="303" r="4" fill="#0b6b58"/>
+  <circle cx="430" cy="303" r="4" fill="#9aa8b5"/>
+  <circle cx="450" cy="303" r="4" fill="#9aa8b5"/>
+  <circle cx="470" cy="303" r="4" fill="#9aa8b5"/>
+</svg>
